@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"
+      integrity="sha512-b2QcS5SsA8tZodcDtGRELiGv5SaKSk1vDHDaQRda0htPYWZ6046lr3kJ5bAAQdpV2mmA/4v0wQF9MyU6/pDIAg=="
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div
+      class="container mt-5 vh-100 justify-content-center align-items-center d-flex flex-column"
+    >
+      <button id="start-btn" class="btn btn-primary btn-large mb-3">
+        Inizia
+      </button>
+
+      <div class="mb-4 d-none" id="numbers">NUMERI</div>
+      <div id="timer" class="mb-4 d-none"></div>
+
+      <form action="" id="numbers-form" class="d-flex mb-4 d-none">
+        <input class="form-control mx-2" type="number" name="" />
+        <input class="form-control mx-2" type="number" name="" />
+        <input class="form-control mx-2" type="number" name="" />
+        <input class="form-control mx-2" type="number" name="" />
+        <input class="form-control mx-2" type="number" name="" />
+        <button type="submit" class="btn btn-success">Controlla</button>
+      </form>
+      <div id="result" class="text-center d-none">Hai indovinato X numeri</div>
+    </div>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
